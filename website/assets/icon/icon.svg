@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <!-- YouDemall Offline bespoke brand mark: architectural Y-chevron docking into a local archive bar
+       on a deep emerald squircle. Zero Udemy branding or colours. -->
+  <defs>
+    <linearGradient id="ydm-bg" x1="24" y1="16" x2="232" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f966a" />
+      <stop offset="55%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#065f46" />
+    </linearGradient>
+    <linearGradient id="ydm-tray" x1="56" y1="182" x2="200" y2="204" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f0fdf4" />
+      <stop offset="100%" stop-color="#a7f3d0" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#ydm-bg)" />
+  <rect x="3" y="3" width="250" height="250" rx="53" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" />
+  <!-- Stacked course-chapter horizon -->
+  <rect x="84" y="46" width="88" height="10" rx="5" fill="#a7f3d0" fill-opacity="0.42" />
+  <!-- Architectural downward save arrow / Y-chevron -->
+  <path
+    d="M78 100L128 148L178 100"
+    stroke="#fafafa"
+    stroke-width="20"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M128 80V146"
+    stroke="#fafafa"
+    stroke-width="20"
+    stroke-linecap="round"
+  />
+  <!-- Local offline archive dock -->
+  <rect x="58" y="180" width="140" height="22" rx="11" fill="url(#ydm-tray)" />
+</svg>
