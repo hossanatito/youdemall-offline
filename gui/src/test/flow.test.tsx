@@ -283,15 +283,15 @@ describe("the app", () => {
   });
 
   it("shows the player's controls below the video", async () => {
-    open("&step=done");
-    await screen.findByRole("heading", { name: "Done", level: 1 }, LONG);
-    fireEvent.click(screen.getByRole("button", { name: /^Library/ }));
-    fireEvent.click(await screen.findByRole("button", { name: "Watch" }));
+    open("&scenario=library");
+    fireEvent.click(await screen.findByRole("button", { name: /^Library/ }));
+    const watchButtons = await screen.findAllByRole("button", { name: "Watch" }, LONG);
+    fireEvent.click(watchButtons[0]);
     expect(await screen.findByRole("button", { name: "Play" }, LONG)).toBeTruthy();
     expect(screen.getByRole("slider", { name: "Position in the video" })).toBeTruthy();
     expect(screen.getByRole("slider", { name: "Volume" })).toBeTruthy();
     expect(screen.getByRole("button", { name: "Full screen" })).toBeTruthy();
     expect(screen.getByRole("button", { name: "Captions" }).getAttribute("aria-pressed")).toBe("true");
     expect(document.querySelector("video")?.hasAttribute("controls")).toBe(false);
-  }, 20000);
+  });
 });
