@@ -3,6 +3,7 @@
   "name": "youdemall-offline",
   "compatibility_date": "2026-12-21",
   "workers_dev": true,
+  "previews": {},
   "assets": {
     "directory": "./website",
     "html_handling": "drop-trailing-slash",
